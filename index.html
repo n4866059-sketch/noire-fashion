@@ -2,317 +2,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOIRÉ | Luxury Fashion</title>
-<meta name="description" content="Discover timeless luxury fashion at NOIRÉ.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: #090909;
-  color: #f5f2ec;
-  font-family: 'Inter', sans-serif;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-.container {
-  width: 90%;
-  max-width: 1250px;
-  margin: auto;
-}
-
-header {
-  height: 85px;
-  display: flex;
-  align-items: center;
-  border-bottom: 1px solid #252525;
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 30px;
-  letter-spacing: 4px;
-}
-
-.logo span {
-  color: #c6a76b;
-}
-
-.links {
-  display: flex;
-  gap: 35px;
-  font-size: 12px;
-  letter-spacing: 1px;
-  color: #c9c4bb;
-}
-
-.links a:hover {
-  color: #c6a76b;
-}
-
-.shop-btn {
-  border: 1px solid #c6a76b;
-  color: #c6a76b;
-  padding: 13px 22px;
-  font-size: 11px;
-  letter-spacing: 1px;
-}
-
-.hero {
-  min-height: 650px;
-  display: flex;
-  align-items: center;
-  background:
-  linear-gradient(90deg, rgba(0,0,0,.92), rgba(0,0,0,.2)),
-  url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1600') center/cover;
-}
-
-.hero-content {
-  width: 90%;
-  max-width: 1250px;
-  margin: auto;
-}
-
-.eyebrow {
-  color: #c6a76b;
-  font-size: 11px;
-  letter-spacing: 4px;
-  margin-bottom: 25px;
-}
-
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 8vw, 95px);
-  line-height: 1.1;
-  font-weight: 400;
-  max-width: 750px;
-}
-
-.hero p {
-  color: #c5c0b8;
-  margin: 25px 0 35px;
-  font-size: 14px;
-}
-
-.hero-button {
-  display: inline-block;
-  background: #c6a76b;
-  color: #090909;
-  padding: 17px 30px;
-  font-size: 11px;
-  letter-spacing: 2px;
-}
-
-.collection {
-  padding-top: 110px;
-  padding-bottom: 110px;
-  text-align: center;
-}
-
-.collection h2,
-.about h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 48px;
-  font-weight: 400;
-}
-
-.section-text {
-  color: #99938a;
-  margin: 15px 0 45px;
-  font-size: 13px;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  text-align: left;
-}
-
-.product-image {
-  height: 390px;
-  background-size: cover;
-  background-position: center;
-  margin-bottom: 20px;
-}
-
-.image-one {
-  background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700');
-}
-
-.image-two {
-  background-image: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700');
-}
-
-.image-three {
-  background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700');
-}
-
-.product h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 20px;
-  font-weight: 400;
-}
-
-.product p {
-  color: #99938a;
-  font-size: 12px;
-  margin-top: 8px;
-}
-
-.about {
-  padding: 100px 0;
-  text-align: center;
-  background: #111;
-}
-
-.about p:last-child {
-  max-width: 550px;
-  margin: 20px auto 0;
-  color: #aaa;
-  line-height: 2;
-  font-size: 13px;
-}
-
-footer {
-  padding: 55px 5%;
-  text-align: center;
-  border-top: 1px solid #252525;
-}
-
-footer p {
-  color: #99938a;
-  font-size: 12px;
-  margin-top: 15px;
-}
-
-.copyright {
-  margin-top: 35px;
-  font-size: 10px;
-}
-
-@media (max-width: 700px) {
-  header {
-    height: auto;
-    padding: 20px 0;
-  }
-
-  .links {
-    display: none;
-  }
-
-  .hero {
-    min-height: 570px;
-  }
-
-  .products {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .product-image {
-    height: 430px;
-  }
-
-  .collection h2,
-  .about h2 {
-    font-size: 38px;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOIRÉ — Discover timeless luxury fashion.">
+  <title>NOIRÉ | Luxury Fashion</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-  <nav class="container">
-    <a href="#" class="logo">NOIRÉ<span>.</span></a>
+  <header>
+    <a href="#" class="logo">NOIRÉ</a>
 
-    <div class="links">
-      <a href="#">HOME</a>
+    <nav>
+      <a href="#home">HOME</a>
       <a href="#collection">COLLECTION</a>
       <a href="#about">ABOUT</a>
       <a href="#contact">CONTACT</a>
-    </div>
+    </nav>
+  </header>
 
-    <a href="#collection" class="shop-btn">SHOP NOW</a>
-  </nav>
-</header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p>THE ART OF ELEGANCE</p>
+        <h1>Discover Your Style.</h1>
+        <p>
+          Timeless pieces. Modern elegance.
+          Find your signature look with NOIRÉ.
+        </p>
+        <a href="#collection" class="btn">EXPLORE COLLECTION</a>
+      </div>
+    </section>
 
-<main>
-  <section class="hero">
-    <div class="hero-content">
-      <div class="eyebrow">THE NEW COLLECTION — 2026</div>
-      <h1>Elegance<br>Never Fades.</h1>
-      <p>Discover a world of timeless style and modern luxury.</p>
-      <a href="#collection" class="hero-button">EXPLORE COLLECTION</a>
-    </div>
-  </section>
+    <section class="section" id="collection">
+      <h2>Our Collection</h2>
+      <p>Elegance in every detail.</p>
 
-  <section class="collection container" id="collection">
-    <div class="eyebrow">CURATED FOR YOU</div>
-    <h2>Our Collection</h2>
-    <p class="section-text">A timeless selection of modern essentials.</p>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80" alt="Elegant fashion outfit">
+          <h3>Timeless Elegance</h3>
+          <span>Discover the look</span>
+        </article>
 
-    <div class="products">
-      <article class="product">
-        <div class="product-image image-one"></div>
-        <h3>Classic Elegance</h3>
-        <p>Timeless fashion</p>
-      </article>
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Modern fashion collection">
+          <h3>Modern Classics</h3>
+          <span>Discover the look</span>
+        </article>
 
-      <article class="product">
-        <div class="product-image image-two"></div>
-        <h3>Modern Silhouette</h3>
-        <p>Designed for every moment</p>
-      </article>
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Luxury fashion style">
+          <h3>New Essentials</h3>
+          <span>Discover the look</span>
+        </article>
+      </div>
+    </section>
 
-      <article class="product">
-        <div class="product-image image-three"></div>
-        <h3>Golden Details</h3>
-        <p>Luxury in every detail</p>
-      </article>
-    </div>
-  </section>
+    <section class="section" id="about">
+      <h2>About NOIRÉ</h2>
+      <p>
+        A celebration of individuality, confidence and timeless style.
+      </p>
+    </section>
+  </main>
 
-  <section class="about" id="about">
-    <div class="container">
-      <div class="eyebrow">OUR PHILOSOPHY</div>
-      <h2>Less, But Better.</h2>
-      <p>NOIRÉ celebrates timeless elegance, thoughtful design and the beauty of simplicity.</p>
-    </div>
-  </section>
-</main>
-
-<footer id="contact">
-  <a href="#" class="logo">NOIRÉ<span>.</span></a>
-  <p>Timeless style. Endless elegance.</p>
-  <p class="copyright">© 2026 NOIRÉ. All rights reserved.</p>
-</footer>
+  <footer id="contact">
+    <p>© 2026 NOIRÉ. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>
