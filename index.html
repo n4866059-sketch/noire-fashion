@@ -4,72 +4,269 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NOIRÉ — Discover timeless luxury fashion.">
   <title>NOIRÉ | Luxury Fashion</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Discover timeless fashion at NOIRÉ.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0c0c0c;
+      color: #f5f1eb;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      height: 85px;
+      padding: 0 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #292929;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 30px;
+      letter-spacing: 7px;
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      padding: 70px 8%;
+      background:
+        linear-gradient(90deg, #0c0c0c 10%, rgba(12,12,12,.65) 55%, transparent),
+        url("noire-model.jpg") center 35% / cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 470px;
+    }
+
+    .eyebrow {
+      color: #c5a77b;
+      letter-spacing: 5px;
+      font-size: 11px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(48px, 8vw, 85px);
+      font-weight: normal;
+      line-height: 1.05;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      color: #c4c0bb;
+      line-height: 1.8;
+      font-size: 14px;
+      margin-bottom: 35px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 16px 30px;
+      background: #c5a77b;
+      color: #111;
+      text-decoration: none;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    .section {
+      padding: 85px 8%;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      font-weight: normal;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      color: #999;
+      font-size: 13px;
+      margin-bottom: 45px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      text-align: left;
+    }
+
+    .product-image {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      object-position: center;
+      background: #202020;
+    }
+
+    .product h3 {
+      font-family: Georgia, serif;
+      font-size: 19px;
+      font-weight: normal;
+      margin-top: 17px;
+    }
+
+    .product p {
+      color: #aaa;
+      font-size: 12px;
+      margin-top: 8px;
+    }
+
+    .about {
+      background: #151515;
+      padding: 75px 10%;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-family: Georgia, serif;
+      font-size: 35px;
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: auto;
+      color: #aaa;
+      line-height: 2;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 35px 7%;
+      text-align: center;
+      color: #888;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 0 5%;
+        height: 75px;
+      }
+
+      .logo {
+        font-size: 23px;
+        letter-spacing: 4px;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 9px;
+        letter-spacing: 1px;
+      }
+
+      .hero {
+        min-height: 570px;
+        background-position: 58% center;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .product-image {
+        height: 420px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
   <header>
-    <a href="#" class="logo">NOIRÉ</a>
-
+    <div class="logo">NOIRÉ</div>
     <nav>
       <a href="#home">HOME</a>
       <a href="#collection">COLLECTION</a>
       <a href="#about">ABOUT</a>
-      <a href="#contact">CONTACT</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-content">
-        <p>THE ART OF ELEGANCE</p>
-        <h1>Discover Your Style.</h1>
+        <div class="eyebrow">THE ART OF ELEGANCE</div>
+        <h1>Discover<br>Your Style.</h1>
         <p>
-          Timeless pieces. Modern elegance.
-          Find your signature look with NOIRÉ.
+          Timeless elegance. Modern identity.
+          Explore a world where fashion meets sophistication.
         </p>
-        <a href="#collection" class="btn">EXPLORE COLLECTION</a>
+        <a href="#collection" class="button">EXPLORE COLLECTION</a>
       </div>
     </section>
 
     <section class="section" id="collection">
       <h2>Our Collection</h2>
-      <p>Elegance in every detail.</p>
+      <p class="subtitle">A new expression of timeless fashion.</p>
 
       <div class="products">
         <article class="product">
-          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80" alt="Elegant fashion outfit">
-          <h3>Timeless Elegance</h3>
-          <span>Discover the look</span>
+          <img class="product-image" src="noire-model.jpg" alt="Noire fashion editorial">
+          <h3>Midnight Elegance</h3>
+          <p>Discover the collection</p>
         </article>
 
         <article class="product">
-          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Modern fashion collection">
+          <img class="product-image" src="noire-model.jpg" alt="Noire fashion style">
           <h3>Modern Classics</h3>
-          <span>Discover the look</span>
+          <p>Discover the collection</p>
         </article>
 
         <article class="product">
-          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Luxury fashion style">
-          <h3>New Essentials</h3>
-          <span>Discover the look</span>
+          <img class="product-image" src="noire-model.jpg" alt="Noire luxury fashion">
+          <h3>Timeless Pieces</h3>
+          <p>Discover the collection</p>
         </article>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <h2>About NOIRÉ</h2>
+    <section class="about" id="about">
+      <h2>Beyond Fashion.</h2>
       <p>
-        A celebration of individuality, confidence and timeless style.
+        NOIRÉ is an expression of confidence,
+        individuality and timeless elegance.
+        Designed for those who define their own style.
       </p>
     </section>
   </main>
 
-  <footer id="contact">
-    <p>© 2026 NOIRÉ. All rights reserved.</p>
+  <footer>
+    © 2026 NOIRÉ — ALL RIGHTS RESERVED
   </footer>
 
 </body>
 </html>
+
